@@ -1,5 +1,7 @@
 # Double AIgents DSAR MCP server
 
+[![Double AIgents DSAR MCP server](https://glama.ai/mcp/servers/JimmyBoy-Git/doubleaigents-dsar-mcp/badges/score.svg)](https://glama.ai/mcp/servers/JimmyBoy-Git/doubleaigents-dsar-mcp) [![Double AIgents DSAR MCP connector](https://glama.ai/mcp/connectors/com.doubleaigents.www/dsar/badges/score.svg)](https://glama.ai/mcp/connectors/com.doubleaigents.www/dsar)
+
 A public, read-only [MCP](https://modelcontextprotocol.io) server for GDPR subject access requests (DSARs) and personal data breaches, for the UK, the EU and Switzerland.
 
 **Endpoint (Streamable HTTP, no auth, no key):** `https://www.doubleaigents.com/api/mcp`
@@ -31,6 +33,16 @@ claude mcp add --transport http doubleaigents-dsar https://www.doubleaigents.com
 ```
 
 Any MCP client that supports Streamable HTTP: point it at the endpoint above.
+
+## Try it on Glama
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/JimmyBoy-Git/doubleaigents-dsar-mcp). There you can browse its tools and check its quality score, or test it online in the [MCP Inspector](https://glama.ai/mcp/inspector) before you add it to your client.
+
+Also listed in the [official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.doubleaigents.www/dsar) and on [plug.directory](https://plug.directory/servers/com.doubleaigents.www/dsar).
+
+## Who runs it
+
+Double AIgents does fixed-price DSAR redaction and CCTV redaction for UK employers, HR teams and law firms: we search, redact third-party data, apply exemptions with written reasons and check every pack twice. [See the service](https://www.doubleaigents.com/subject-access-request-redaction-uk).
 
 ## Privacy
 
